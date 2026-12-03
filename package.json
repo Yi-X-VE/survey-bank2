@@ -1,0 +1,11 @@
+{
+  "name": "survey-quiz",
+  "version": "1.0.0",
+  "private": true,
+  "description": "《工程测量》选择题练习（纯静态，可部署 GitHub Pages）",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "test": "node test/core.test.js"
+  },
+  "license": "MIT"
+}

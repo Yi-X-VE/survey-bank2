@@ -1,0 +1,137 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f766e">
+<title>工程测量 · 题库练习（习题册 + 4 套期末试卷）</title>
+<meta name="description" content="《工程测量》客观题在线练习：习题册 9 章 + 4 套期末试卷，共 243 道选择题、多选题与判断题，即时判分、逐题解析、错题重做。">
+<meta property="og:title" content="工程测量 · 题库练习">
+<meta property="og:description" content="习题册 + 4 套期末试卷，243 道客观题，即时判分与解析。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Cpath d='M14 44h36M20 44V26l12-8 12 8v18' fill='none' stroke='%23fff' stroke-width='4' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow" id="hero-eyebrow">习题册（第 1-7 章）+ 4 套期末试卷</p>
+    <h1 class="hero-title" id="hero-title">工程测量 · 题库练习</h1>
+    <p class="hero-sub" id="hero-sub">客观题 243 道 · 单项选择 / 多项选择 / 判断</p>
+    <ul class="hero-stats">
+      <li><strong id="stat-count">243</strong><span>总题量</span></li>
+      <li><strong id="stat-src">5</strong><span>题源</span></li>
+      <li><strong id="stat-analysis">90</strong><span>带解析</span></li>
+    </ul>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="view-home" class="view">
+    <h2 class="section-title">选择题库</h2>
+
+    <div class="pick-bar" id="pick-bar">
+      <span class="pick-label">每次随机抽</span>
+      <button class="pick-btn" type="button" data-count="0">全部</button>
+      <button class="pick-btn" type="button" data-count="10">10 题</button>
+      <button class="pick-btn" type="button" data-count="20">20 题</button>
+      <button class="pick-btn" type="button" data-count="30">30 题</button>
+      <button class="pick-btn" type="button" data-count="50">50 题</button>
+    </div>
+
+    <div class="mode-list" id="source-list"></div>
+
+    <h2 class="section-title">评分规则</h2>
+    <ol class="rules">
+      <li><span class="rule-no">1</span>单选题、判断题：答对得 1 分，答错或未答不得分。</li>
+      <li><span class="rule-no">2</span>多选题：全部选对得 2 分；少选且所选项均正确，每选对一项得 1 分；多选、错选不得分。</li>
+      <li><span class="rule-no">3</span>作答后立即给出对错与解析，交卷后可逐题回顾、只练错题。</li>
+    </ol>
+
+    <p class="tip">小提示：电脑端可用键盘 A–E 选选项、← → 切题、Enter 确认或下一题。</p>
+  </section>
+
+  <section id="view-result" class="view" hidden>
+    <div class="result-hero">
+      <p class="result-mode" id="result-mode">题库</p>
+      <p class="result-score"><span id="result-score">0</span><small id="result-total">/ 0 分</small></p>
+      <p class="result-sub" id="result-sub">正确率 0% · 用时 00:00 · —</p>
+      <ul class="result-stats">
+        <li><strong class="s-ok" id="r-right">0</strong><span>全对</span></li>
+        <li><strong class="s-part" id="r-part">0</strong><span>少选</span></li>
+        <li><strong class="s-bad" id="r-wrong">0</strong><span>错误</span></li>
+        <li><strong class="s-none" id="r-none">0</strong><span>未答</span></li>
+      </ul>
+    </div>
+
+    <div class="result-actions">
+      <button class="btn btn-accent" type="button" id="btn-retry-wrong" hidden>只练错题</button>
+      <button class="btn btn-ghost" type="button" id="btn-again">再练一次</button>
+      <button class="btn btn-ghost" type="button" id="btn-home">返回首页</button>
+    </div>
+
+    <h2 class="section-title">逐题回顾（<span id="review-count">0</span> 题）</h2>
+    <div class="review" id="review"></div>
+  </section>
+
+</main>
+
+<section id="view-quiz" class="view" hidden>
+  <div class="quiz-head">
+    <div class="progress" role="progressbar" aria-label="答题进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress">
+      <span class="progress-bar" id="progress-bar"></span>
+    </div>
+    <div class="wrap">
+      <div class="quiz-meta">
+        <span class="pill pill-solid" id="pill-mode">题库</span>
+        <span class="pill" id="pill-type">单项选择</span>
+        <span class="meta-pos" id="meta-pos">1 / 30</span>
+        <span class="meta-time" id="meta-time">00:00</span>
+        <span class="meta-score" id="meta-score">得分 0</span>
+        <button class="link-btn" type="button" id="btn-finish">交卷</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <article class="qcard">
+      <div class="qhead">
+        <span class="qno" id="q-no">1</span>
+        <span class="qtype" id="q-type">单项选择 · 1 分</span>
+      </div>
+      <h2 class="stem" id="q-stem"></h2>
+      <div class="options" id="options"></div>
+      <p class="hint" id="q-hint" hidden>多选题：可选多项，选好后点「确认答案」</p>
+
+      <div class="feedback" id="feedback" hidden aria-live="polite">
+        <div class="fb-top">
+          <strong class="fb-title" id="fb-title"></strong>
+          <span class="fb-answer" id="fb-answer"></span>
+        </div>
+        <p class="fb-text" id="fb-text"></p>
+      </div>
+    </article>
+
+    <nav class="quiz-nav">
+      <button class="btn btn-ghost" type="button" id="btn-prev">上一题</button>
+      <button class="btn btn-primary" type="button" id="btn-confirm" hidden>确认答案</button>
+      <button class="btn btn-primary" type="button" id="btn-next">下一题</button>
+    </nav>
+  </div>
+</section>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p>题源：江西水利电力大学《工程测量》习题册 · 南昌工程学院期末试卷 4 套</p>
+    <p class="foot-meta">答案按通用教材整理，仅供学习参考 · 纯静态页面，可部署于 GitHub Pages</p>
+  </div>
+</footer>
+
+<script src="assets/questions.js"></script>
+<script src="assets/quiz-core.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
+
